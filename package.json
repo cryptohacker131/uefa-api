@@ -38,6 +38,8 @@
   "scripts": {
     "build": "microbundle && cp src/*.d.ts dist/",
     "dev": "microbundle watch",
+    "ucl:recent": "tsx scripts/ucl-recent-matches.ts",
+    "ucl:current": "tsx scripts/ucl-current-score.ts",
     "fix": "biome check --write src/",
     "lint": "biome check src/",
     "ci": "biome ci --reporter=github src/",
@@ -45,7 +47,8 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^1.8.1",
-    "microbundle": "^0.15.1"
+    "microbundle": "^0.15.1",
+    "tsx": "^4.19.2"
   },
   "files": [
     "LICENSE",
